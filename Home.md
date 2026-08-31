@@ -1,1 +1,1 @@
-Welcome to the Debugging-Troubleshooting wiki!
+All my fixes i've found while having issues with computers
