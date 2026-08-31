@@ -1,1 +1,1 @@
-If the windows start menu is stuck on the homescreen OR if the taskbar is not registering go into **Task Manager** and reset **'windows.exe'**.
+If the windows start menu is stuck on the homescreen OR if the taskbar is not registering go into **Task Manager** and reset **'Explorer.exe'**.
